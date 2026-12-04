@@ -5,7 +5,7 @@
   <a href="https://t.me/tfnuklir"><img src="https://img.shields.io/badge/group-t.me%2Ftfnuklir-26a5e4" alt="Telegram group"></a>
 </p>
 
-# Marzban Autoscript (TF NUKLIR)
+# Marzban Autoscript 
 
 An installer for [Marzban](https://github.com/Gozargah/Marzban) (Xray) plus SSH/OpenVPN on a single VPS, with a CLI menu, subscription pages for Xray and SSH, and automatic SSL.
 
